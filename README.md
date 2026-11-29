@@ -53,6 +53,8 @@ Karena setiap halaman memiliki isi dan informasi yang berbeda. Header hanya digu
 
 require_once membuat file cukup dipanggil satu kali sehingga tidak perlu menyalin kode header berulang kali. Selain itu, kode menjadi lebih singkat, mudah diperbaiki, dan mengurangi kemungkinan kesalahan.
 
+
+Percobaan Function
 <img width="409" height="140" alt="Screenshot 2026-11-29 162037" src="https://github.com/user-attachments/assets/fd491551-5917-4120-a0cb-815995374748" />
 
 <img width="179" height="53" alt="Screenshot 2026-11-29 162047" src="https://github.com/user-attachments/assets/1c330373-9cf3-4b18-9c81-e31f4bbab644" />
@@ -69,6 +71,8 @@ require_once membuat file cukup dipanggil satu kali sehingga tidak perlu menyali
 
 <img width="954" height="192" alt="Screenshot 2026-11-29 175720" src="https://github.com/user-attachments/assets/e281253a-6063-4e09-ad18-d6a723ed5f13" />
 
+
+Percobaan Routing
 <img width="959" height="172" alt="Screenshot 2026-11-29 180047" src="https://github.com/user-attachments/assets/5841923c-6f1e-4ff2-8884-ed284f5ad67d" />
 
 <img width="959" height="155" alt="Screenshot 2026-11-29 180210" src="https://github.com/user-attachments/assets/beedace6-42ca-4b8f-9b23-cf84009db0c3" />
