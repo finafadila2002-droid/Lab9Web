@@ -69,10 +69,10 @@ Percobaan Function
 
 <img width="956" height="457" alt="Screenshot 2026-11-29 162329" src="https://github.com/user-attachments/assets/81454927-9bcb-4f62-850a-c595d6d4f743" />
 
-<img width="954" height="192" alt="Screenshot 2026-11-29 175720" src="https://github.com/user-attachments/assets/e281253a-6063-4e09-ad18-d6a723ed5f13" />
-
 
 Percobaan Routing
+<img width="954" height="192" alt="Screenshot 2026-11-29 175720" src="https://github.com/user-attachments/assets/e281253a-6063-4e09-ad18-d6a723ed5f13" />
+
 <img width="959" height="172" alt="Screenshot 2026-11-29 180047" src="https://github.com/user-attachments/assets/5841923c-6f1e-4ff2-8884-ed284f5ad67d" />
 
 <img width="959" height="155" alt="Screenshot 2026-11-29 180210" src="https://github.com/user-attachments/assets/beedace6-42ca-4b8f-9b23-cf84009db0c3" />
