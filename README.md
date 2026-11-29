@@ -1,6 +1,41 @@
 # Lab9Web
 LAPORAN PRAKTIKUM 9
 
+Praktikum ini membahas pembuatan aplikasi PHP modular dengan konsep pemisahan bagian website agar kode lebih rapi dan mudah dikelola.
+
+Berdasarkan README, ada empat konsep utama yang dipelajari:
+1. Penggunaan header.php sebagai bagian tampilan yang digunakan bersama.
+2. Penggunaan footer.php sebagai bagian bawah halaman yang digunakan bersama.
+3. Pemisahan konten setiap halaman ke file masing-masing.
+4. Penggunaan require_once untuk memanggil file yang dibutuhkan tanpa menyalin kode berulang kali.
+
+1. Memahami konsep aplikasi PHP modular
+PHP modular adalah teknik membagi kode website menjadi beberapa file berdasarkan fungsinya.
+Tujuannya:
+- Membuat kode lebih terstruktur.
+- Memudahkan pengelolaan website.
+- Menghindari penulisan kode yang sama berulang kali.
+- Memudahkan perbaikan jika terjadi kesalahan.
+
+2. Membuat file header.php
+File header.php digunakan untuk menampilkan bagian atas website.
+
+3. Membuat file footer.php
+File footer.php digunakan untuk menampilkan bagian bawah website.
+
+4. Membuat file konten halaman
+Setiap halaman mempunyai file tersendiri karena informasi yang ditampilkan berbeda.
+Contohnya:
+- Dashboard untuk halaman utama.
+- Home untuk halaman beranda.
+- Tentang untuk informasi aplikasi.
+- Kontak untuk informasi kontak.
+- Data Barang untuk menampilkan data.
+- Tambah Barang untuk memasukkan data baru.
+
+5. Menghubungkan File Menggunakan require_once
+Setelah file header, footer, dan konten dibuat, langkah berikutnya adalah menghubungkan semuanya.
+
 Analisis Hasil
 1. Bagian mana yang digunakan bersama oleh semua halaman?
 
